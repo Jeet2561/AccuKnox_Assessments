@@ -1,0 +1,6 @@
+user_id,first_name,last_name,email,phone,city,signup_date
+1,Aarav,Shah,aarav.shah@example.com,9000000001,Rajkot,2026-01-15
+2,Diya,Patel,diya.patel@example.com,9000000002,Ahmedabad,2026-02-03
+3,Rohan,Mehta,rohan.mehta@example.com,9000000003,Gandhinagar,2026-03-21
+4,Isha,Desai,isha.desai@example.com,9000000004,Surat,2026-04-09
+5,Kabir,Joshi,kabir.joshi@example.com,9000000005,Vadodara,2026-05-30
